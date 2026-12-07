@@ -156,9 +156,201 @@
 
 
 // method
-static void hapybd()
-{
-    Console.WriteLine("happy birth day to ya");
-}
+//static void hapybd()
+//{
+//    Console.WriteLine("happy birth day to ya");
+//}
 
-hapybd();
+//hapybd();
+
+//string name = "ben";
+//static void bdof(string bdboy)
+//{
+//    Console.WriteLine($"happy birth day to {bdboy}");
+//}
+//bdof(name);
+
+
+//return
+
+//using ConsoleApp1;
+
+//static int multply(int num,int num2)
+//{
+
+
+//    return num * num2;
+//}
+
+//Console.Write("first num: ");
+//int n1 = Convert.ToInt32(Console.ReadLine());
+
+//Console.Write("second num: ");
+//int n2 = Convert.ToInt32(Console.ReadLine());
+
+//Console.WriteLine(multply(n1,n2));
+
+//classes
+
+//class messages {
+
+//    void hello()
+//    {
+//        Console.WriteLine("hello!!!");
+//    }
+
+//    void by()
+//    {
+//        Console.WriteLine("good by!!!");
+//    }
+
+//}
+
+
+//using ConsoleApp1;
+
+//Message msg = new();
+//msg.hello();
+//msg.by();
+
+
+//objects
+//Human h1 = new();
+//h1.age = 22;
+//h1.name = "tom";
+
+//h1.hi();
+//h1.year();
+
+//class Human
+//{
+//    public string name;
+//    public int age;
+
+//    public void hi()
+//    {
+//        Console.WriteLine("hi "+name);
+//    }
+//    public void year()
+//    {
+//        Console.WriteLine($"you are {age} years old");
+//    }
+//}
+
+// constructor
+
+//Human h1 = new Human("gary",29);
+
+
+//h1.hi();
+//h1.year();
+
+//class Human
+//{
+//    public string name;
+//    public int age;
+
+//    public Human(string name,int age)
+//    {
+//        this.name = name;
+//        this.age = age;
+//    }
+
+//    public void hi()
+//    {
+//        Console.WriteLine("hi " + name);
+//    }
+//    public void year()
+//    {
+//        Console.WriteLine($"you are {age} years old");
+//    }
+//}
+
+
+// list
+
+//using System.Collections.Generic;
+
+//List<string> food = new List<string>();
+
+//food.Add("Pizza");
+//food.Add("hamburger");
+//food.Add("pineapple");
+
+////Console.WriteLine(food[0]);
+
+//food.Remove("pineapple");
+//food.Insert(0,"apple");
+//food.Sort();
+
+//string[] FdArray = food.ToArray();
+//foreach (string item in food)
+//{
+//    Console.WriteLine(item);
+//}
+
+//Console.WriteLine(food.Contains("banana"));
+
+
+
+
+// list of objects
+
+//using System.Collections.Generic;
+
+//List<player> players = new List<player>();
+//players.Add(new player("Abebe"));
+//players.Add(new player("kbede"));
+
+//foreach(player player in players)
+//{
+//    Console.WriteLine(player);
+//}
+
+
+//class player
+//{
+//    public string name;
+
+//    public player(string name)
+//    {
+//        this.name = name;
+//    }
+//    public override string ToString()
+//    {
+//        return name;
+//    }
+//}
+
+
+// getter and setter
+
+Car car = new Car(100);
+
+Console.WriteLine(car.Speed);
+
+
+class Car
+{
+    private int speed;
+    public Car(int speed)
+    {
+        Speed = speed;
+    }
+
+    public int Speed
+    {
+        get { return speed; }
+        set
+        {
+            if (value > 500)
+            {
+                speed = 500;
+            }
+            else
+            {
+                speed = value;
+            }
+        }
+    }
+}
