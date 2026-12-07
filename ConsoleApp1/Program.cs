@@ -325,32 +325,60 @@
 
 // getter and setter
 
-Car car = new Car(100);
+//Car car = new Car(100);
 
-Console.WriteLine(car.Speed);
+//Console.WriteLine(car.Speed);
 
 
-class Car
+//class Car
+//{
+//    private int speed;
+//    public Car(int speed)
+//    {
+//        Speed = speed;
+//    }
+
+//    public int Speed
+//    {
+//        get { return speed; }
+//        set
+//        {
+//            if (value > 500)
+//            {
+//                speed = 500;
+//            }
+//            else
+//            {
+//                speed = value;
+//            }
+//        }
+//    }
+//}
+
+
+using ConsoleApp1;
+using System.Collections.Generic;
+
+List<Product> products = new List<Product>();
+
+products.Add(new Product(1, "apple", 345.50m));
+products.Add(new Product(2, "pineapple", 155));
+
+foreach (Product prd in products)
 {
-    private int speed;
-    public Car(int speed)
-    {
-        Speed = speed;
-    }
+    Console.WriteLine(prd);
+}
 
-    public int Speed
+foreach (Product prd in products)
+{
+    if (prd.id == 2)
     {
-        get { return speed; }
-        set
-        {
-            if (value > 500)
-            {
-                speed = 500;
-            }
-            else
-            {
-                speed = value;
-            }
-        }
+        prd.Price = 247.60m;
     }
 }
+
+foreach (Product prd in products)
+{
+    Console.WriteLine(prd);
+}
+
